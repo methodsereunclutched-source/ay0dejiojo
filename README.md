@@ -1,42 +1,71 @@
-- NIST CSF 2.0 assessment.
-- ISO 27001 gap analysis.
-- Cybersecurity risk register.
-- SOC 2 audit evidence checklist.
-- Third-party vendor risk assessment.
+Hi, I'm Ayodeji Ojo 👋
 
+IT Support Specialist | Systems Administration | Cloud | Cybersecurity | GRC
 
-Tool / Technology
+IT professional with 10+ years of experience in technical support, IT service delivery, enterprise troubleshooting, team leadership, and IT operations.
 
-How it is used in GRC
+I have experience supporting enterprise environments, resolving hardware and software incidents, managing escalations, working with ITSM platforms, and supporting end users across geographically distributed teams.
 
-NIST CSF 2.0
+I'm currently expanding my hands-on portfolio in Microsoft Azure, cybersecurity, IT governance, risk and compliance (GRC), and security frameworks.
 
-Cybersecurity risk assessments and maturity assessments
+🛠️ Technical Skills
 
-ISO 27001:2022
+IT Support: Windows troubleshooting, hardware diagnostics, desktop support, Tier 1–2 support
 
-ISMS implementation, gap analysis and Statement of Applicability
+Microsoft Technologies: Microsoft 365, Windows, Azure fundamentals, SCCM, Microsoft Intune concepts
 
-Microsoft Excel
+ITSM: ServiceNow, Salesforce, Microsoft Dynamics 365, ITIL practices
 
-Risk registers, control mapping, audit evidence and compliance tracking
+Systems & Networking: Active Directory concepts, TCP/IP, DNS, DHCP, network troubleshooting
 
-ServiceNow GRC
+Cybersecurity: Security fundamentals, vulnerability management concepts, SIEM fundamentals
 
-Enterprise risk, policy, compliance and audit workflows
+GRC & Compliance: NIST CSF, NIST SP 800-53, ISO/IEC 27001:2022, SOC 2
 
-RSA Archer
+Automation & Data: PowerShell fundamentals, SQL, Excel, Power BI
 
-Enterprise governance, risk and compliance management
+🎓 Certifications
 
-AuditBoard
+CompTIA Security+ CE (Valid through May 2028)
 
-Internal audit, risk management and compliance
+BSc Information Technology (Hons) – Networking
 
-OneTrust
+🚀 Projects & Hands-on Labs
 
-Third-party risk, privacy and compliance management
+I'm building practical projects to demonstrate my technical capabilities.
 
-CSV / Markdown
+IT Support & Windows Troubleshooting Labs
 
-Structured risk data and professional technical documentation
+Microsoft Azure Administration Labs
+
+PowerShell Automation Scripts
+
+NIST Cybersecurity Framework Assessments
+
+ISO 27001:2022 Internal Audit Documentation
+
+SOC 2 Compliance & Security Control Assessments
+
+Projects will be added as I complete and document each lab.
+
+🎯 Professional Interests
+
+IT Support and Systems Administration
+
+Microsoft Azure and Cloud Operations
+
+Cybersecurity Operations
+
+Governance, Risk & Compliance (GRC)
+
+NIST and ISO 27001 Security Frameworks
+
+IT Asset and Service Management
+
+📫 Connect With Me
+
+LinkedIn: https://linkedin.com/in/ayodeji-ojo-26091424
+
+GitHub: https://github.com/methodsereunclutched-source
+
+Learning continuously. Building practical solutions. Strengthening enterprise IT and cybersecurity capabilities.

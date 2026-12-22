@@ -1,5 +1,3 @@
-add exceptionally in demand project to my github account ( ) for :
-GRC portfolio projects:
 - NIST CSF 2.0 assessment.
 - ISO 27001 gap analysis.
 - Cybersecurity risk register.
@@ -23,10 +21,6 @@ Microsoft Excel
 
 Risk registers, control mapping, audit evidence and compliance tracking
 
-GitHub
-
-Portfolio documentation, version control and project publication
-
 ServiceNow GRC
 
 Enterprise risk, policy, compliance and audit workflows
@@ -46,5 +40,3 @@ Third-party risk, privacy and compliance management
 CSV / Markdown
 
 Structured risk data and professional technical documentation
-
-and use  Jira as the  project tool .

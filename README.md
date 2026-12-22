@@ -1,4 +1,4 @@
-Hi, I'm Ayodeji Ojo 👋
+Hi, I'm Ayodeji Ojo
 
 IT Support Specialist | Systems Administration | Cloud | Cybersecurity | GRC
 
